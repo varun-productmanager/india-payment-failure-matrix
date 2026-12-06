@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: bbps-bill-pay-upi
+expected_outcome: |
+  A failure matrix covering bill fetch failures, UPI intent abandonment, pending/deemed states, debit-without-credit with
+  RBI T+1 reversal, NPCI status-check limits, payment success but biller not updated, duplicate bill payment, and
+  cashback reversal on refund, with user messages, support macros (incl. Hindi/Hinglish) and metrics.

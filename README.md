@@ -16,6 +16,8 @@ Part of a small set of open-source AI agent skills for product managers building
 - Metrics to monitor and a list of rules to re-verify before launch
 - Covers UPI (intent, QR, collect), AutoPay/e-mandates, cards, IMPS/NEFT/payouts, wallets/UPI Lite, BBPS, refunds
 
+**See a full example:** [failure matrix for electricity bill payment via BBPS + UPI](examples/failure-matrix.md)
+
 ## Install
 
 This follows the open [Agent Skills](https://agentskills.io) `SKILL.md` format.
@@ -39,6 +41,7 @@ git clone https://github.com/varun-productmanager/india-payment-failure-matrix.g
 ```
 SKILL.md        instructions the agent follows
 references/     knowledge the skill loads when needed
+examples/       a full sample output
 evals/          a test case with the checks a good answer must pass
 ```
 
